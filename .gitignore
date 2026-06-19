@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+dist/
+build/
+.env
+
+# локальные черновики и материалы курса (не для репозитория)
+PROJECT_NOTES.md
+ЧЕРНОВИК_ОТВЕТОВ_тетрадь.md
+*.pdf
+*.docx
+protect_local.sh

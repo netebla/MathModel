@@ -1,0 +1,37 @@
+[
+  {
+    "info_delay": 0,
+    "total_cost": 2013.0,
+    "whip_factory": 1.0,
+    "whip_distributor": 1.0,
+    "max_backlog_distributor": 0.0
+  },
+  {
+    "info_delay": 1,
+    "total_cost": 1829.0,
+    "whip_factory": 1.2239583333333333,
+    "whip_distributor": 1.2239583333333333,
+    "max_backlog_distributor": 0.0
+  },
+  {
+    "info_delay": 2,
+    "total_cost": 1649.0,
+    "whip_factory": 1.4374999999999998,
+    "whip_distributor": 1.4374999999999998,
+    "max_backlog_distributor": 0.0
+  },
+  {
+    "info_delay": 3,
+    "total_cost": 1473.0,
+    "whip_factory": 1.640625,
+    "whip_distributor": 1.640625,
+    "max_backlog_distributor": 0.0
+  },
+  {
+    "info_delay": 4,
+    "total_cost": 1817.0,
+    "whip_factory": 1.8333333333333333,
+    "whip_distributor": 1.8333333333333333,
+    "max_backlog_distributor": 0.0
+  }
+]

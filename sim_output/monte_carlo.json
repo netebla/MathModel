@@ -1,0 +1,20 @@
+{
+  "n_runs": 500,
+  "demand": "нед.1-4: 5, нед.5+: N(9.0, 2.0²)",
+  "total_cost_mean": 2068.39,
+  "total_cost_stdev": 19.657536404009274,
+  "total_cost_min": 2015.0,
+  "total_cost_max": 2142.0,
+  "whip_mean": {
+    "retail": 1.0,
+    "wholesaler": 1.0,
+    "distributor": 1.0,
+    "factory": 1.0
+  },
+  "max_backlog_mean": {
+    "retail": 4.116,
+    "wholesaler": 0.0,
+    "distributor": 0.0,
+    "factory": 0.0
+  }
+}

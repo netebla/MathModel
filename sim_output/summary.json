@@ -1,0 +1,300 @@
+{
+  "scenarios": [
+    {
+      "name": "pass_through",
+      "metrics": {
+        "weeks": 52,
+        "var_demand": 1.136094674556213,
+        "echelons": {
+          "retail": {
+            "label": "Ритейл",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 141.0,
+            "max_backlog": 0.0,
+            "max_inventory": 11.0,
+            "max_order": 9
+          },
+          "wholesaler": {
+            "label": "Оптовик",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "distributor": {
+            "label": "Дистрибьютор",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "factory": {
+            "label": "Завод",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          }
+        },
+        "total_cost": 2013.0
+      },
+      "params": {
+        "lead_time": 2
+      }
+    },
+    {
+      "name": "pass_through_no_jump",
+      "metrics": {
+        "weeks": 52,
+        "var_demand": 0.0,
+        "echelons": {
+          "retail": {
+            "label": "Ритейл",
+            "var_orders": 0,
+            "whip_index": Infinity,
+            "total_cost": 521.0,
+            "max_backlog": 0.0,
+            "max_inventory": 11.0,
+            "max_order": 5
+          },
+          "wholesaler": {
+            "label": "Оптовик",
+            "var_orders": 0,
+            "whip_index": Infinity,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 5
+          },
+          "distributor": {
+            "label": "Дистрибьютор",
+            "var_orders": 0,
+            "whip_index": Infinity,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 5
+          },
+          "factory": {
+            "label": "Завод",
+            "var_orders": 0,
+            "whip_index": Infinity,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 5
+          }
+        },
+        "total_cost": 2393.0
+      },
+      "params": {
+        "lead_time": 2
+      }
+    },
+    {
+      "name": "pass_through_no_initial_bump",
+      "metrics": {
+        "weeks": 52,
+        "var_demand": 1.7751479289940828,
+        "echelons": {
+          "retail": {
+            "label": "Ритейл",
+            "var_orders": 1.7751479289940828,
+            "whip_index": 1.0,
+            "total_cost": 149.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "wholesaler": {
+            "label": "Оптовик",
+            "var_orders": 1.7751479289940828,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "distributor": {
+            "label": "Дистрибьютор",
+            "var_orders": 1.7751479289940828,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "factory": {
+            "label": "Завод",
+            "var_orders": 1.7751479289940828,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          }
+        },
+        "total_cost": 2021.0
+      },
+      "params": {
+        "lead_time": 2
+      }
+    },
+    {
+      "name": "shared_demand",
+      "metrics": {
+        "weeks": 52,
+        "var_demand": 1.136094674556213,
+        "echelons": {
+          "retail": {
+            "label": "Ритейл",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 141.0,
+            "max_backlog": 0.0,
+            "max_inventory": 11.0,
+            "max_order": 9
+          },
+          "wholesaler": {
+            "label": "Оптовик",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "distributor": {
+            "label": "Дистрибьютор",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "factory": {
+            "label": "Завод",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          }
+        },
+        "total_cost": 2013.0
+      },
+      "params": {
+        "lead_time": 2
+      }
+    },
+    {
+      "name": "deficit_aggressive",
+      "metrics": {
+        "weeks": 52,
+        "var_demand": 1.136094674556213,
+        "echelons": {
+          "retail": {
+            "label": "Ритейл",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 141.0,
+            "max_backlog": 0.0,
+            "max_inventory": 11.0,
+            "max_order": 9
+          },
+          "wholesaler": {
+            "label": "Оптовик",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "distributor": {
+            "label": "Дистрибьютор",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "factory": {
+            "label": "Завод",
+            "var_orders": 1.136094674556213,
+            "whip_index": 1.0,
+            "total_cost": 624.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          }
+        },
+        "total_cost": 2013.0
+      },
+      "params": {
+        "k": 1.0,
+        "lead_time": 2
+      }
+    },
+    {
+      "name": "moving_average",
+      "metrics": {
+        "weeks": 52,
+        "var_demand": 1.136094674556213,
+        "echelons": {
+          "retail": {
+            "label": "Ритейл",
+            "var_orders": 1.2751479289940828,
+            "whip_index": 1.1223958333333333,
+            "total_cost": 231.0,
+            "max_backlog": 2.0,
+            "max_inventory": 11.0,
+            "max_order": 9
+          },
+          "wholesaler": {
+            "label": "Оптовик",
+            "var_orders": 1.517751479289941,
+            "whip_index": 1.3359375,
+            "total_cost": 444.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "distributor": {
+            "label": "Дистрибьютор",
+            "var_orders": 1.7485207100591715,
+            "whip_index": 1.5390625,
+            "total_cost": 448.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          },
+          "factory": {
+            "label": "Завод",
+            "var_orders": 1.967455621301775,
+            "whip_index": 1.7317708333333333,
+            "total_cost": 452.0,
+            "max_backlog": 0.0,
+            "max_inventory": 12.0,
+            "max_order": 9
+          }
+        },
+        "total_cost": 1575.0
+      },
+      "params": {
+        "window": 3,
+        "lead_time": 2
+      }
+    }
+  ]
+}

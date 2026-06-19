@@ -1,0 +1,68 @@
+{
+  "note": "replay использует фактические заказы; расхождения в отгрузках ожидаемы",
+  "metrics": {
+    "weeks": 52,
+    "var_demand": 1.3905325443786982,
+    "echelons": {
+      "retail": {
+        "label": "Ритейл",
+        "var_orders": 70.5780325443787,
+        "whip_index": 50.756117021276594,
+        "total_cost": 1450.0,
+        "max_backlog": 33.0,
+        "max_inventory": 50.0,
+        "max_order": 35
+      },
+      "wholesaler": {
+        "label": "Оптовик",
+        "var_orders": 177.0621301775148,
+        "whip_index": 127.3340425531915,
+        "total_cost": 5317.0,
+        "max_backlog": 31.0,
+        "max_inventory": 167.0,
+        "max_order": 60
+      },
+      "distributor": {
+        "label": "Дистрибьютор",
+        "var_orders": 1087.8210059171597,
+        "whip_index": 782.3053191489362,
+        "total_cost": 8358.0,
+        "max_backlog": 41.0,
+        "max_inventory": 324.0,
+        "max_order": 200
+      },
+      "factory": {
+        "label": "Завод",
+        "var_orders": 1725.9567307692307,
+        "whip_index": 1241.2199468085107,
+        "total_cost": 3813.0,
+        "max_backlog": 39.0,
+        "max_inventory": 291.0,
+        "max_order": 200
+      }
+    },
+    "total_cost": 18938.0
+  },
+  "order_comparison": {
+    "retail": {
+      "mean_abs_error": 0.0,
+      "max_abs_error": 0.0,
+      "match_rate": 1.0
+    },
+    "wholesaler": {
+      "mean_abs_error": 0.0,
+      "max_abs_error": 0.0,
+      "match_rate": 1.0
+    },
+    "distributor": {
+      "mean_abs_error": 0.0,
+      "max_abs_error": 0.0,
+      "match_rate": 1.0
+    },
+    "factory": {
+      "mean_abs_error": 0.0,
+      "max_abs_error": 0.0,
+      "match_rate": 1.0
+    }
+  }
+}
